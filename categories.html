@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Browse LUXEBAG categories — backpacks, handbags, travel, laptop, duffel and tote bags.">
+  <meta name="author" content="LUXEBAG">
+  <meta name="theme-color" content="#1a1a1a">
+  <title>Categories | LUXEBAG</title>
+
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231a1a1a'/%3E%3Ctext x='16' y='22' font-size='16' text-anchor='middle' fill='%23c9a961' font-family='Georgia,serif'%3ELB%3C/text%3E%3C/svg%3E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="style.css?v=2">
+</head>
+
+<body data-page="categories">
+
+  <div id="loader" class="loader" aria-hidden="true">
+    <div class="loader-logo">LUXEBAG</div>
+    <div class="loader-bar"><span></span></div>
+  </div>
+
+  <!-- NAVIGATION BAR -->
+  <header id="navbar" class="navbar" role="banner">
+    <div class="nav-container">
+      <a href="index.html" class="brand" aria-label="LUXEBAG — go to home">
+        <span class="brand-mark">L</span>
+        <span class="brand-text">LUXE<span>BAG</span></span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="shop.html" class="nav-link">Shop</a></li>
+          <li><a href="categories.html" class="nav-link active">Categories</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="themeToggle" class="icon-btn" aria-label="Toggle dark or light mode">
+          <i class="fa-solid fa-moon"></i>
+        </button>
+        <button id="searchToggle" class="icon-btn" aria-label="Open search" aria-expanded="false">
+          <i class="fa-solid fa-magnifying-glass"></i>
+        </button>
+        <button id="cartToggle" class="icon-btn cart-btn" aria-label="Open shopping cart">
+          <i class="fa-solid fa-bag-shopping"></i>
+          <span id="cartCount" class="cart-count" aria-live="polite">0</span>
+        </button>
+        <button id="hamburger" class="icon-btn hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <div id="searchBar" class="search-bar">
+      <input type="search" id="searchInput" placeholder="Search luxury bags..." aria-label="Search products">
+      <button class="search-close" id="searchClose" aria-label="Close search">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- PAGE BANNER -->
+    <section class="page-banner" aria-label="Categories page header">
+      <div class="container">
+        <p class="section-eyebrow">Explore</p>
+        <h1>Our Categories</h1>
+        <p class="page-banner-sub">Choose a collection to start exploring.</p>
+      </div>
+    </section>
+
+    <!-- CATEGORIES GRID -->
+    <section class="section categories-section" aria-labelledby="categories-title">
+      <div class="container">
+        <h2 id="categories-title" class="visually-hidden">Product categories</h2>
+
+        <div class="categories-grid">
+          <a href="shop.html" class="category-card reveal" data-category="Backpacks" aria-label="Backpacks category">
+            <div class="category-img">
+              <img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?q=80&w=600&auto=format&fit=crop" alt="Backpacks" loading="lazy">
+              <span class="category-overlay"><i class="fa-solid fa-arrow-right"></i></span>
+            </div>
+            <h3>Backpacks</h3>
+            <span class="category-count">12 styles</span>
+          </a>
+
+          <a href="shop.html" class="category-card reveal" data-category="Handbags" aria-label="Handbags category">
+            <div class="category-img">
+              <img src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?q=80&w=600&auto=format&fit=crop" alt="Handbags" loading="lazy">
+              <span class="category-overlay"><i class="fa-solid fa-arrow-right"></i></span>
+            </div>
+            <h3>Handbags</h3>
+            <span class="category-count">16 styles</span>
+          </a>
+
+          <a href="shop.html" class="category-card reveal" data-category="Travel Bags" aria-label="Travel bags category">
+            <div class="category-img">
+              <img src="https://images.unsplash.com/photo-1553531384-cc64ac80f931?q=80&w=600&auto=format&fit=crop" alt="Travel bags" loading="lazy">
+              <span class="category-overlay"><i class="fa-solid fa-arrow-right"></i></span>
+            </div>
+            <h3>Travel Bags</h3>
+            <span class="category-count">10 styles</span>
+          </a>
+
+          <a href="shop.html" class="category-card reveal" data-category="Laptop Bags" aria-label="Laptop bags category">
+            <div class="category-img">
+              <img src="https://images.unsplash.com/photo-1553532434-5ab5b6b84993?q=80&w=600&auto=format&fit=crop" alt="Laptop bags" loading="lazy">
+              <span class="category-overlay"><i class="fa-solid fa-arrow-right"></i></span>
+            </div>
+            <h3>Laptop Bags</h3>
+            <span class="category-count">8 styles</span>
+          </a>
+
+          <a href="shop.html" class="category-card reveal" data-category="Duffel Bags" aria-label="Duffel bags category">
+            <div class="category-img">
+              <img src="https://images.unsplash.com/photo-1565098772267-60af42b81ef2?q=80&w=600&auto=format&fit=crop" alt="Duffel bags" loading="lazy">
+              <span class="category-overlay"><i class="fa-solid fa-arrow-right"></i></span>
+            </div>
+            <h3>Duffel Bags</h3>
+            <span class="category-count">6 styles</span>
+          </a>
+
+          <a href="shop.html" class="category-card reveal" data-category="Tote Bags" aria-label="Tote bags category">
+            <div class="category-img">
+              <img src="https://images.unsplash.com/photo-1591561954557-26941169b49e?q=80&w=600&auto=format&fit=crop" alt="Tote bags" loading="lazy">
+              <span class="category-overlay"><i class="fa-solid fa-arrow-right"></i></span>
+            </div>
+            <h3>Tote Bags</h3>
+            <span class="category-count">9 styles</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA STRIP -->
+    <section class="section newsletter-section" aria-label="Call to action">
+      <div class="container">
+        <div class="newsletter-box reveal">
+          <div class="newsletter-icon"><i class="fa-solid fa-bag-shopping"></i></div>
+          <h2>Can't Decide?</h2>
+          <p>Browse the full collection and let our best sellers inspire you.</p>
+          <a href="shop.html" class="btn btn-gold">Browse All Bags <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer" role="contentinfo">
+    <div class="container footer-grid">
+      <div class="footer-col footer-brand">
+        <a href="index.html" class="brand">
+          <span class="brand-mark">L</span>
+          <span class="brand-text">LUXE<span>BAG</span></span>
+        </a>
+        <p>Crafted with passion in Milan. Premium bags for those who carry the world with them.</p>
+        <div class="social-icons">
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" aria-label="Twitter / X"><i class="fa-brands fa-x-twitter"></i></a>
+          <a href="#" aria-label="Pinterest"><i class="fa-brands fa-pinterest-p"></i></a>
+          <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+        </div>
+      </div>
+
+      <nav class="footer-col" aria-label="Quick links">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="shop.html">Shop</a></li>
+          <li><a href="categories.html">Categories</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer-col" aria-label="Categories">
+        <h3>Categories</h3>
+        <ul>
+          <li><a href="shop.html">Backpacks</a></li>
+          <li><a href="shop.html">Handbags</a></li>
+          <li><a href="shop.html">Travel Bags</a></li>
+          <li><a href="shop.html">Laptop Bags</a></li>
+          <li><a href="shop.html">Duffel Bags</a></li>
+        </ul>
+      </nav>
+
+      <div class="footer-col footer-contact">
+        <h3>Contact</h3>
+        <ul>
+          <li><i class="fa-solid fa-location-dot"></i>24 Atelier Lane, Milan, Italy</li>
+          <li><i class="fa-solid fa-phone"></i>+39 02 1234 567</li>
+          <li><i class="fa-solid fa-envelope"></i>care@luxebag.com</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2026 LUXEBAG. All rights reserved. &nbsp;|&nbsp; Crafted with <i class="fa-solid fa-heart"></i></p>
+    </div>
+  </footer>
+
+  <!-- CART DRAWER -->
+  <aside id="cartSidebar" class="cart-sidebar" role="dialog" aria-modal="true" aria-label="Shopping cart" aria-hidden="true">
+    <div class="cart-backdrop" data-close-cart></div>
+    <div class="cart-panel">
+      <div class="cart-header">
+        <h2>Your Cart <span id="cartTotalCount">(0)</span></h2>
+        <button class="icon-btn" data-close-cart aria-label="Close cart"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+      <div id="cartItems" class="cart-items"></div>
+      <div id="cartEmpty" class="cart-empty">
+        <i class="fa-solid fa-bag-shopping"></i>
+        <p>Your cart is empty</p>
+        <a href="shop.html" class="btn btn-outline" data-close-cart>Continue Shopping</a>
+      </div>
+      <div class="cart-footer">
+        <div class="cart-summary">
+          <div class="summary-row"><span>Subtotal</span><span id="cartSubtotal">$0.00</span></div>
+          <div class="summary-row"><span>Shipping</span><span id="cartShipping">Free</span></div>
+          <div class="summary-row total"><span>Total</span><span id="cartTotal">$0.00</span></div>
+        </div>
+        <button id="clearCart" class="btn btn-ghost"><i class="fa-solid fa-trash"></i> Empty Cart</button>
+        <a href="checkout.html" id="checkoutLink" class="btn btn-gold"><i class="fa-solid fa-lock"></i> Checkout</a>
+      </div>
+    </div>
+  </aside>
+
+  <div id="toastContainer" class="toast-container" aria-live="polite" aria-atomic="true"></div>
+  <button id="backToTop" class="back-to-top" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+
+  <script src="script.js?v=2"></script>
+</body>
+</html>

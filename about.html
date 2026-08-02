@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Learn about LUXEBAG — our story, mission and the craftsmanship behind every luxury bag.">
+  <meta name="author" content="LUXEBAG">
+  <meta name="theme-color" content="#1a1a1a">
+  <title>About Us | LUXEBAG</title>
+
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231a1a1a'/%3E%3Ctext x='16' y='22' font-size='16' text-anchor='middle' fill='%23c9a961' font-family='Georgia,serif'%3ELB%3C/text%3E%3C/svg%3E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="style.css?v=2">
+</head>
+
+<body data-page="about">
+
+  <div id="loader" class="loader" aria-hidden="true">
+    <div class="loader-logo">LUXEBAG</div>
+    <div class="loader-bar"><span></span></div>
+  </div>
+
+  <!-- NAVIGATION BAR -->
+  <header id="navbar" class="navbar" role="banner">
+    <div class="nav-container">
+      <a href="index.html" class="brand" aria-label="LUXEBAG — go to home">
+        <span class="brand-mark">L</span>
+        <span class="brand-text">LUXE<span>BAG</span></span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="shop.html" class="nav-link">Shop</a></li>
+          <li><a href="categories.html" class="nav-link">Categories</a></li>
+          <li><a href="about.html" class="nav-link active">About</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="themeToggle" class="icon-btn" aria-label="Toggle dark or light mode">
+          <i class="fa-solid fa-moon"></i>
+        </button>
+        <button id="searchToggle" class="icon-btn" aria-label="Open search" aria-expanded="false">
+          <i class="fa-solid fa-magnifying-glass"></i>
+        </button>
+        <button id="cartToggle" class="icon-btn cart-btn" aria-label="Open shopping cart">
+          <i class="fa-solid fa-bag-shopping"></i>
+          <span id="cartCount" class="cart-count" aria-live="polite">0</span>
+        </button>
+        <button id="hamburger" class="icon-btn hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <div id="searchBar" class="search-bar">
+      <input type="search" id="searchInput" placeholder="Search luxury bags..." aria-label="Search products">
+      <button class="search-close" id="searchClose" aria-label="Close search">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- PAGE BANNER -->
+    <section class="page-banner" aria-label="About page header">
+      <div class="container">
+        <p class="section-eyebrow">Our Story</p>
+        <h1>About LUXEBAG</h1>
+        <p class="page-banner-sub">Craftsmanship, elegance and a love for the journey.</p>
+      </div>
+    </section>
+
+    <!-- ABOUT STORY -->
+    <section class="section about-section" aria-labelledby="about-title">
+      <div class="container about-grid">
+        <div class="about-image reveal">
+          <img src="https://images.unsplash.com/photo-1591561954557-26941169b49e?q=80&w=900&auto=format&fit=crop" alt="LUXEBAG atelier craft" loading="lazy">
+          <div class="about-badge">
+            <span class="counter" data-target="18">0</span><span>+</span>
+            <p>Years of Craftsmanship</p>
+          </div>
+        </div>
+
+        <div class="about-content reveal">
+          <p class="section-eyebrow">Est. 2008</p>
+          <h2 id="about-title" class="section-title">Where Craftsmanship<br>Meets Elegance</h2>
+          <p class="about-text">
+            Founded in a small Italian atelier, LUXEBAG has grown into a global name in luxury travel and everyday carry. Every piece is cut, stitched and finished by master artisans using the finest full-grain leather and responsibly sourced hardware.
+          </p>
+
+          <h3 class="about-mission-title">Our Mission</h3>
+          <p class="about-text">
+            To craft bags that last a lifetime — combining timeless design with uncompromising quality, while supporting ethical production and the communities behind our craft.
+          </p>
+
+          <ul class="about-points">
+            <li><i class="fa-solid fa-circle-check"></i> Handmade by master artisans</li>
+            <li><i class="fa-solid fa-circle-check"></i> Ethically sourced materials</li>
+            <li><i class="fa-solid fa-circle-check"></i> Lifetime repair guarantee</li>
+          </ul>
+          <a href="shop.html" class="btn btn-gold">Shop The Collection</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ANIMATED STATS -->
+    <section class="section" aria-label="Company statistics">
+      <div class="container">
+        <div class="stats reveal">
+          <div class="stat">
+            <span class="counter" data-target="25000">0</span><span>+</span>
+            <p>Happy Customers</p>
+          </div>
+          <div class="stat">
+            <span class="counter" data-target="120">0</span><span>+</span>
+            <p>Premium Products</p>
+          </div>
+          <div class="stat">
+            <span class="counter" data-target="35">0</span><span>+</span>
+            <p>Countries Served</p>
+          </div>
+          <div class="stat">
+            <span class="counter" data-target="98">0</span><span>%</span>
+            <p>5-Star Reviews</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section id="reviews" class="section reviews-section" aria-labelledby="reviews-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-eyebrow">Loved Worldwide</p>
+          <h2 id="reviews-title" class="section-title">What Our Customers Say</h2>
+        </div>
+
+        <div class="testimonial-slider reveal" role="region" aria-roledescription="carousel" aria-label="Customer reviews">
+          <div id="testimonialTrack" class="testimonial-track"></div>
+          <button class="testimonial-nav prev" aria-label="Previous review"><i class="fa-solid fa-chevron-left"></i></button>
+          <button class="testimonial-nav next" aria-label="Next review"><i class="fa-solid fa-chevron-right"></i></button>
+          <div class="testimonial-dots" id="testimonialDots"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- NEWSLETTER -->
+    <section class="section newsletter-section" aria-labelledby="newsletter-title">
+      <div class="container">
+        <div class="newsletter-box reveal">
+          <div class="newsletter-icon"><i class="fa-solid fa-envelope-open-text"></i></div>
+          <h2 id="newsletter-title">Join The LUXEBAG Circle</h2>
+          <p>Subscribe for exclusive drops, private sales and 10% off your first order.</p>
+          <form id="newsletterForm" class="newsletter-form" novalidate>
+            <label for="newsletterEmail" class="visually-hidden">Email address</label>
+            <input type="email" id="newsletterEmail" name="email" placeholder="Enter your email address" autocomplete="email">
+            <button type="submit" class="btn btn-gold">Subscribe</button>
+            <p class="form-msg" id="newsletterMsg" role="status"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer" role="contentinfo">
+    <div class="container footer-grid">
+      <div class="footer-col footer-brand">
+        <a href="index.html" class="brand">
+          <span class="brand-mark">L</span>
+          <span class="brand-text">LUXE<span>BAG</span></span>
+        </a>
+        <p>Crafted with passion in Milan. Premium bags for those who carry the world with them.</p>
+        <div class="social-icons">
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" aria-label="Twitter / X"><i class="fa-brands fa-x-twitter"></i></a>
+          <a href="#" aria-label="Pinterest"><i class="fa-brands fa-pinterest-p"></i></a>
+          <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+        </div>
+      </div>
+
+      <nav class="footer-col" aria-label="Quick links">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="shop.html">Shop</a></li>
+          <li><a href="categories.html">Categories</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer-col" aria-label="Categories">
+        <h3>Categories</h3>
+        <ul>
+          <li><a href="shop.html">Backpacks</a></li>
+          <li><a href="shop.html">Handbags</a></li>
+          <li><a href="shop.html">Travel Bags</a></li>
+          <li><a href="shop.html">Laptop Bags</a></li>
+          <li><a href="shop.html">Duffel Bags</a></li>
+        </ul>
+      </nav>
+
+      <div class="footer-col footer-contact">
+        <h3>Contact</h3>
+        <ul>
+          <li><i class="fa-solid fa-location-dot"></i>24 Atelier Lane, Milan, Italy</li>
+          <li><i class="fa-solid fa-phone"></i>+39 02 1234 567</li>
+          <li><i class="fa-solid fa-envelope"></i>care@luxebag.com</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2026 LUXEBAG. All rights reserved. &nbsp;|&nbsp; Crafted with <i class="fa-solid fa-heart"></i></p>
+    </div>
+  </footer>
+
+  <!-- CART DRAWER -->
+  <aside id="cartSidebar" class="cart-sidebar" role="dialog" aria-modal="true" aria-label="Shopping cart" aria-hidden="true">
+    <div class="cart-backdrop" data-close-cart></div>
+    <div class="cart-panel">
+      <div class="cart-header">
+        <h2>Your Cart <span id="cartTotalCount">(0)</span></h2>
+        <button class="icon-btn" data-close-cart aria-label="Close cart"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+      <div id="cartItems" class="cart-items"></div>
+      <div id="cartEmpty" class="cart-empty">
+        <i class="fa-solid fa-bag-shopping"></i>
+        <p>Your cart is empty</p>
+        <a href="shop.html" class="btn btn-outline" data-close-cart>Continue Shopping</a>
+      </div>
+      <div class="cart-footer">
+        <div class="cart-summary">
+          <div class="summary-row"><span>Subtotal</span><span id="cartSubtotal">$0.00</span></div>
+          <div class="summary-row"><span>Shipping</span><span id="cartShipping">Free</span></div>
+          <div class="summary-row total"><span>Total</span><span id="cartTotal">$0.00</span></div>
+        </div>
+        <button id="clearCart" class="btn btn-ghost"><i class="fa-solid fa-trash"></i> Empty Cart</button>
+        <a href="checkout.html" id="checkoutLink" class="btn btn-gold"><i class="fa-solid fa-lock"></i> Checkout</a>
+      </div>
+    </div>
+  </aside>
+
+  <div id="toastContainer" class="toast-container" aria-live="polite" aria-atomic="true"></div>
+  <button id="backToTop" class="back-to-top" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+
+  <script src="script.js?v=2"></script>
+</body>
+</html>

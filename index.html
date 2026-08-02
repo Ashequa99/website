@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- ============================================
+       META / SEO
+  ============================================= -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="LUXEBAG — Premium handcrafted bags for the modern traveller. Explore backpacks, handbags, travel and laptop bags crafted from the finest materials.">
+  <meta name="keywords" content="premium bags, luxury handbags, backpacks, travel bags, laptop bags, duffel bags, tote bags">
+  <meta name="author" content="LUXEBAG">
+  <meta name="theme-color" content="#1a1a1a">
+  <title>LUXEBAG | Premium Luxury Bags</title>
+
+  <!-- Favicon (inline SVG) -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231a1a1a'/%3E%3Ctext x='16' y='22' font-size='16' text-anchor='middle' fill='%23c9a961' font-family='Georgia,serif'%3ELB%3C/text%3E%3C/svg%3E">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+  <!-- Main stylesheet (v2 = cache bust) -->
+  <link rel="stylesheet" href="style.css?v=2">
+</head>
+
+<body data-page="home">
+
+  <!-- ============================================
+       LOADING SCREEN
+  ============================================= -->
+  <div id="loader" class="loader" aria-hidden="true">
+    <div class="loader-logo">LUXEBAG</div>
+    <div class="loader-bar"><span></span></div>
+  </div>
+
+  <!-- ============================================
+       NAVIGATION BAR (shared on every page)
+  ============================================= -->
+  <header id="navbar" class="navbar" role="banner">
+    <div class="nav-container">
+      <a href="index.html" class="brand" aria-label="LUXEBAG — go to home">
+        <span class="brand-mark">L</span>
+        <span class="brand-text">LUXE<span>BAG</span></span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html" class="nav-link active">Home</a></li>
+          <li><a href="shop.html" class="nav-link">Shop</a></li>
+          <li><a href="categories.html" class="nav-link">Categories</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="themeToggle" class="icon-btn" aria-label="Toggle dark or light mode">
+          <i class="fa-solid fa-moon"></i>
+        </button>
+        <button id="searchToggle" class="icon-btn" aria-label="Open search" aria-expanded="false">
+          <i class="fa-solid fa-magnifying-glass"></i>
+        </button>
+        <button id="cartToggle" class="icon-btn cart-btn" aria-label="Open shopping cart">
+          <i class="fa-solid fa-bag-shopping"></i>
+          <span id="cartCount" class="cart-count" aria-live="polite">0</span>
+        </button>
+        <button id="hamburger" class="icon-btn hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <div id="searchBar" class="search-bar">
+      <input type="search" id="searchInput" placeholder="Search luxury bags..." aria-label="Search products">
+      <button class="search-close" id="searchClose" aria-label="Close search">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============================================
+         HERO SECTION
+    ============================================= -->
+    <section id="home" class="hero" aria-label="Featured promotion">
+      <div class="hero-bg">
+        <span class="blob blob-1"></span>
+        <span class="blob blob-2"></span>
+        <span class="blob blob-3"></span>
+      </div>
+
+      <div class="hero-slider">
+        <article class="hero-slide active">
+          <div class="hero-content">
+            <p class="hero-tag">New Collection 2026</p>
+            <h1>Crafted For Those Who<br><em>Travel In Style</em></h1>
+            <p class="hero-desc">Discover hand-finished luxury bags designed to carry your world elegantly — wherever it takes you.</p>
+            <a href="shop.html" class="btn btn-gold">Shop Now <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+          <div class="hero-image">
+            <img src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?q=80&w=1200&auto=format&fit=crop" alt="Luxury leather handbag on display" loading="eager">
+          </div>
+        </article>
+
+        <article class="hero-slide">
+          <div class="hero-content">
+            <p class="hero-tag">The Signature Edit</p>
+            <h1>Timeless Leather.<br><em>Modern Soul.</em></h1>
+            <p class="hero-desc">Premium full-grain leather, refined hardware and silhouettes that never go out of season.</p>
+            <a href="shop.html" class="btn btn-gold">Explore <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+          <div class="hero-image">
+            <img src="https://images.unsplash.com/photo-1566150905458-1bf1fc113f0d?q=80&w=1200&auto=format&fit=crop" alt="Elegant beige leather bag" loading="lazy">
+          </div>
+        </article>
+
+        <article class="hero-slide">
+          <div class="hero-content">
+            <p class="hero-tag">Limited Offer</p>
+            <h1>Up To 40% Off<br><em>This Season</em></h1>
+            <p class="hero-desc">Limited-time savings on our most-loved travel and everyday carry collections.</p>
+            <a href="shop.html" class="btn btn-gold">Shop Now <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+          <div class="hero-image">
+            <img src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?q=80&w=1200&auto=format&fit=crop" alt="Premium handbag collection" loading="lazy">
+          </div>
+        </article>
+      </div>
+
+      <div class="hero-dots" role="tablist" aria-label="Hero slides">
+        <button class="dot active" aria-label="Go to slide 1"></button>
+        <button class="dot" aria-label="Go to slide 2"></button>
+        <button class="dot" aria-label="Go to slide 3"></button>
+      </div>
+
+      <a href="#categories" class="scroll-hint" aria-label="Scroll to categories">
+        <i class="fa-solid fa-chevron-down"></i>
+      </a>
+    </section>
+
+    <!-- ============================================
+         BRAND MARQUEE
+    ============================================= -->
+    <section class="brand-strip" aria-label="Brands we stock">
+      <div class="brand-marquee">
+        <div class="brand-track">
+          <span>GUCCI</span><span>PRADA</span><span>LOUIS VUITTON</span><span>CHANEL</span><span>HERMÈS</span><span>BURBERRY</span><span>DIOR</span><span>SAINT LAURENT</span>
+          <span>GUCCI</span><span>PRADA</span><span>LOUIS VUITTON</span><span>CHANEL</span><span>HERMÈS</span><span>BURBERRY</span><span>DIOR</span><span>SAINT LAURENT</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================
+         CATEGORIES PREVIEW
+    ============================================= -->
+    <section id="categories" class="section categories-section" aria-labelledby="categories-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-eyebrow">Browse</p>
+          <h2 id="categories-title" class="section-title">Shop by Category</h2>
+          <p class="section-sub">From everyday carry to weekend escapes — find the perfect match.</p>
+        </div>
+
+        <div class="categories-grid">
+          <a href="categories.html" class="category-card reveal" aria-label="Backpacks category">
+            <div class="category-img">
+              <img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?q=80&w=600&auto=format&fit=crop" alt="Backpacks" loading="lazy">
+              <span class="category-overlay"><i class="fa-solid fa-arrow-right"></i></span>
+            </div>
+            <h3>Backpacks</h3>
+            <span class="category-count">12 styles</span>
+          </a>
+
+          <a href="categories.html" class="category-card reveal" aria-label="Handbags category">
+            <div class="category-img">
+              <img src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?q=80&w=600&auto=format&fit=crop" alt="Handbags" loading="lazy">
+              <span class="category-overlay"><i class="fa-solid fa-arrow-right"></i></span>
+            </div>
+            <h3>Handbags</h3>
+            <span class="category-count">16 styles</span>
+          </a>
+
+          <a href="categories.html" class="category-card reveal" aria-label="Travel bags category">
+            <div class="category-img">
+              <img src="https://images.unsplash.com/photo-1553531384-cc64ac80f931?q=80&w=600&auto=format&fit=crop" alt="Travel bags" loading="lazy">
+              <span class="category-overlay"><i class="fa-solid fa-arrow-right"></i></span>
+            </div>
+            <h3>Travel Bags</h3>
+            <span class="category-count">10 styles</span>
+          </a>
+
+          <a href="categories.html" class="category-card reveal" aria-label="Laptop bags category">
+            <div class="category-img">
+              <img src="https://images.unsplash.com/photo-1553532434-5ab5b6b84993?q=80&w=600&auto=format&fit=crop" alt="Laptop bags" loading="lazy">
+              <span class="category-overlay"><i class="fa-solid fa-arrow-right"></i></span>
+            </div>
+            <h3>Laptop Bags</h3>
+            <span class="category-count">8 styles</span>
+          </a>
+
+          <a href="categories.html" class="category-card reveal" aria-label="Duffel bags category">
+            <div class="category-img">
+              <img src="https://images.unsplash.com/photo-1565098772267-60af42b81ef2?q=80&w=600&auto=format&fit=crop" alt="Duffel bags" loading="lazy">
+              <span class="category-overlay"><i class="fa-solid fa-arrow-right"></i></span>
+            </div>
+            <h3>Duffel Bags</h3>
+            <span class="category-count">6 styles</span>
+          </a>
+
+          <a href="categories.html" class="category-card reveal" aria-label="Tote bags category">
+            <div class="category-img">
+              <img src="https://images.unsplash.com/photo-1591561954557-26941169b49e?q=80&w=600&auto=format&fit=crop" alt="Tote bags" loading="lazy">
+              <span class="category-overlay"><i class="fa-solid fa-arrow-right"></i></span>
+            </div>
+            <h3>Tote Bags</h3>
+            <span class="category-count">9 styles</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================
+         FEATURED PRODUCTS
+    ============================================= -->
+    <section id="shop" class="section shop-section" aria-labelledby="shop-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-eyebrow">Curated For You</p>
+          <h2 id="shop-title" class="section-title">Featured Products</h2>
+          <p class="section-sub">Handpicked luxury essentials loved by thousands of customers worldwide.</p>
+        </div>
+
+        <div id="productsGrid" class="products-grid" aria-live="polite"></div>
+
+        <div class="view-all reveal">
+          <a href="shop.html" class="btn btn-gold">View All Products <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================
+         ABOUT TEASER
+    ============================================= -->
+    <section class="section about-section" aria-labelledby="about-teaser-title">
+      <div class="container about-grid">
+        <div class="about-image reveal">
+          <img src="https://images.unsplash.com/photo-1591561954557-26941169b49e?q=80&w=900&auto=format&fit=crop" alt="LUXEBAG atelier craft" loading="lazy">
+          <div class="about-badge">
+            <span class="counter" data-target="18">0</span><span>+</span>
+            <p>Years of Craftsmanship</p>
+          </div>
+        </div>
+        <div class="about-content reveal">
+          <p class="section-eyebrow">Our Story</p>
+          <h2 id="about-teaser-title" class="section-title">Where Craftsmanship<br>Meets Elegance</h2>
+          <p class="about-text">
+            Founded in a small Italian atelier, LUXEBAG has grown into a global name in luxury travel and everyday carry. Every piece is cut, stitched and finished by master artisans.
+          </p>
+          <ul class="about-points">
+            <li><i class="fa-solid fa-circle-check"></i> Handmade by master artisans</li>
+            <li><i class="fa-solid fa-circle-check"></i> Ethically sourced materials</li>
+            <li><i class="fa-solid fa-circle-check"></i> Lifetime repair guarantee</li>
+          </ul>
+          <a href="about.html" class="btn btn-gold">More About Us</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================
+         CUSTOMER REVIEWS
+    ============================================= -->
+    <section id="reviews" class="section reviews-section" aria-labelledby="reviews-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-eyebrow">Loved Worldwide</p>
+          <h2 id="reviews-title" class="section-title">What Our Customers Say</h2>
+        </div>
+
+        <div class="testimonial-slider reveal" role="region" aria-roledescription="carousel" aria-label="Customer reviews">
+          <div id="testimonialTrack" class="testimonial-track"></div>
+          <button class="testimonial-nav prev" aria-label="Previous review"><i class="fa-solid fa-chevron-left"></i></button>
+          <button class="testimonial-nav next" aria-label="Next review"><i class="fa-solid fa-chevron-right"></i></button>
+          <div class="testimonial-dots" id="testimonialDots"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================
+         NEWSLETTER
+    ============================================= -->
+    <section class="section newsletter-section" aria-labelledby="newsletter-title">
+      <div class="container">
+        <div class="newsletter-box reveal">
+          <div class="newsletter-icon"><i class="fa-solid fa-envelope-open-text"></i></div>
+          <h2 id="newsletter-title">Join The LUXEBAG Circle</h2>
+          <p>Subscribe for exclusive drops, private sales and 10% off your first order.</p>
+          <form id="newsletterForm" class="newsletter-form" novalidate>
+            <label for="newsletterEmail" class="visually-hidden">Email address</label>
+            <input type="email" id="newsletterEmail" name="email" placeholder="Enter your email address" autocomplete="email">
+            <button type="submit" class="btn btn-gold">Subscribe</button>
+            <p class="form-msg" id="newsletterMsg" role="status"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============================================
+       FOOTER (shared on every page)
+  ============================================= -->
+  <footer class="footer" role="contentinfo">
+    <div class="container footer-grid">
+      <div class="footer-col footer-brand">
+        <a href="index.html" class="brand">
+          <span class="brand-mark">L</span>
+          <span class="brand-text">LUXE<span>BAG</span></span>
+        </a>
+        <p>Crafted with passion in Milan. Premium bags for those who carry the world with them.</p>
+        <div class="social-icons">
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" aria-label="Twitter / X"><i class="fa-brands fa-x-twitter"></i></a>
+          <a href="#" aria-label="Pinterest"><i class="fa-brands fa-pinterest-p"></i></a>
+          <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+        </div>
+      </div>
+
+      <nav class="footer-col" aria-label="Quick links">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="shop.html">Shop</a></li>
+          <li><a href="categories.html">Categories</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer-col" aria-label="Categories">
+        <h3>Categories</h3>
+        <ul>
+          <li><a href="shop.html">Backpacks</a></li>
+          <li><a href="shop.html">Handbags</a></li>
+          <li><a href="shop.html">Travel Bags</a></li>
+          <li><a href="shop.html">Laptop Bags</a></li>
+          <li><a href="shop.html">Duffel Bags</a></li>
+        </ul>
+      </nav>
+
+      <div class="footer-col footer-contact">
+        <h3>Contact</h3>
+        <ul>
+          <li><i class="fa-solid fa-location-dot"></i>24 Atelier Lane, Milan, Italy</li>
+          <li><i class="fa-solid fa-phone"></i>+39 02 1234 567</li>
+          <li><i class="fa-solid fa-envelope"></i>care@luxebag.com</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2026 LUXEBAG. All rights reserved. &nbsp;|&nbsp; Crafted with <i class="fa-solid fa-heart"></i></p>
+    </div>
+  </footer>
+
+  <!-- ============================================
+       QUICK VIEW MODAL
+  ============================================= -->
+  <div id="quickViewModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="quickViewTitle" aria-hidden="true">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-content quick-view">
+      <button class="modal-close" data-close-modal aria-label="Close quick view"><i class="fa-solid fa-xmark"></i></button>
+      <div class="quick-view-image">
+        <img id="quickViewImg" src="" alt="Product image">
+      </div>
+      <div class="quick-view-details">
+        <p id="quickViewCategory" class="quick-category"></p>
+        <h3 id="quickViewTitle">Product</h3>
+        <div id="quickViewRating" class="quick-rating"></div>
+        <p id="quickViewPrice" class="quick-price"></p>
+        <p id="quickViewDesc" class="quick-desc"></p>
+        <div class="quick-view-actions">
+          <button id="quickViewCart" class="btn btn-gold"><i class="fa-solid fa-cart-plus"></i> Add to Cart</button>
+          <button id="quickViewWishlist" class="btn btn-outline"><i class="fa-regular fa-heart"></i> Wishlist</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============================================
+       CART DRAWER (shared on every page)
+  ============================================= -->
+  <aside id="cartSidebar" class="cart-sidebar" role="dialog" aria-modal="true" aria-label="Shopping cart" aria-hidden="true">
+    <div class="cart-backdrop" data-close-cart></div>
+    <div class="cart-panel">
+      <div class="cart-header">
+        <h2>Your Cart <span id="cartTotalCount">(0)</span></h2>
+        <button class="icon-btn" data-close-cart aria-label="Close cart"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+      <div id="cartItems" class="cart-items"></div>
+      <div id="cartEmpty" class="cart-empty">
+        <i class="fa-solid fa-bag-shopping"></i>
+        <p>Your cart is empty</p>
+        <a href="shop.html" class="btn btn-outline" data-close-cart>Continue Shopping</a>
+      </div>
+      <div class="cart-footer">
+        <div class="cart-summary">
+          <div class="summary-row"><span>Subtotal</span><span id="cartSubtotal">$0.00</span></div>
+          <div class="summary-row"><span>Shipping</span><span id="cartShipping">Free</span></div>
+          <div class="summary-row total"><span>Total</span><span id="cartTotal">$0.00</span></div>
+        </div>
+        <button id="clearCart" class="btn btn-ghost"><i class="fa-solid fa-trash"></i> Empty Cart</button>
+        <a href="checkout.html" id="checkoutLink" class="btn btn-gold"><i class="fa-solid fa-lock"></i> Checkout</a>
+      </div>
+    </div>
+  </aside>
+
+  <!-- ============================================
+       TOAST / BACK TO TOP
+  ============================================= -->
+  <div id="toastContainer" class="toast-container" aria-live="polite" aria-atomic="true"></div>
+  <button id="backToTop" class="back-to-top" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+
+  <!-- Main script (v2 = cache bust) -->
+  <script src="script.js?v=2"></script>
+</body>
+</html>
